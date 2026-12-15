@@ -10,7 +10,7 @@ I build production-grade web applications, SaaS platforms, and AI-powered interf
 
 ### 🚀 What I'm Building & Architecting
 
-* **[Festify](https://festify-sys.vercel.app)** — Digital Arts Festival Management SaaS built with Next.js 16 (Turbopack), React 19, TypeScript, and Supabase (PostgreSQL). Features an anti-bias "Blind Staging Invariant" stage evaluation system and a pure TypeScript multi-judge scoring engine with 80+ Vitest test suites.
+* **[Festify](https://festify-sys.vercel.app)** ([Architecture Case Study](https://github.com/MohammedJawad1920/festify-case-study)) — Digital Arts Festival Management SaaS built with Next.js 16 (Turbopack), React 19, TypeScript, and Supabase (PostgreSQL). Features an anti-bias "Blind Staging Invariant" stage evaluation system and a pure TypeScript multi-judge scoring engine with 127 Vitest test files.
 * **[Scofist](https://scofist.com)** ([Architecture Case Study](https://github.com/MohammedJawad1920/scofist-case-study)) — Education Management System serving 150+ active students and 1,000+ student/alumni records across 9+ RBAC roles. Built with Next.js 15, MongoDB Atlas M0, Edge Middleware JWT auth, Cloudflare R2 presigned uploads, and a Vercel AI SDK + Gemini assistant with Zod-validated tool calling.
 
 ---

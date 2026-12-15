@@ -11,7 +11,7 @@ I build production-grade web applications, SaaS platforms, and AI-powered interf
 ### 🚀 What I'm Building & Architecting
 
 * **[Festify](https://festify-sys.vercel.app)** — Digital Arts Festival Management SaaS built with Next.js 16 (Turbopack), React 19, TypeScript, and Supabase (PostgreSQL). Features an anti-bias "Blind Staging Invariant" stage evaluation system and a pure TypeScript multi-judge scoring engine with 80+ Vitest test suites.
-* **[Scofist](https://scofist.com)** — Comprehensive Education Management System (EMS) serving 150+ active students across 9 RBAC roles. Features an AI assistant powered by Vercel AI SDK & Google Gemini with Zod-validated function calling, Next.js Edge Middleware JWT auth, and high-throughput virtualized data tables.
+* **[Scofist](https://scofist.com)** ([Architecture Case Study](https://github.com/MohammedJawad1920/scofist-case-study)) — Education Management System serving 150+ active students and 1,000+ student/alumni records across 9+ RBAC roles. Built with Next.js 15, MongoDB Atlas M0, Edge Middleware JWT auth, Cloudflare R2 presigned uploads, and a Vercel AI SDK + Gemini assistant with Zod-validated tool calling.
 
 ---
 
@@ -42,6 +42,7 @@ I build production-grade web applications, SaaS platforms, and AI-powered interf
 
 #### Cloud, DevOps & Testing
 [![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://vercel.com/)
+[![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white)](https://railway.app/)
 [![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)](https://vitest.dev/)
 [![Testing Library](https://img.shields.io/badge/Testing%20Library-E33332?style=flat-square&logo=testinglibrary&logoColor=white)](https://testing-library.com/)
 [![Cloudflare R2](https://img.shields.io/badge/Cloudflare%20R2-F38020?style=flat-square&logo=cloudflare&logoColor=white)](https://www.cloudflare.com/)
@@ -72,4 +73,4 @@ I build production-grade web applications, SaaS platforms, and AI-powered interf
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammed-jawad-t-s-006b94415)
 [![Portfolio](https://img.shields.io/badge/Live%20Demo-festify--sys.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://festify-sys.vercel.app)
-[![Email](https://img.shields.io/badge/Email-jawadthuruthi%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jawadthuruthi@gmail.com)
+[![Email](https://img.shields.io/badge/Email-ksdjabbu%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ksdjabbu@gmail.com)
